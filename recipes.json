@@ -1,0 +1,223 @@
+[
+  {
+    "id": 1,
+    "name": "Paneer Butter Masala",
+    "image": "images/paneerbuttermasala.jpg",
+    "type":"veg",
+    "category":"main course",
+    "ingredients": [
+      "200g paneer",
+      "2 tomatoes",
+      "1 onion",
+      "cream",
+      "butter",
+      "garam masala"
+    ],
+    "steps": [
+      "Saute onions and tomatoes",
+      "Blend into gravy",
+      "Add butter and spices",
+      "Add paneer cubes",
+      "Cook 5 minutes and serve"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Masala Dosa",
+    "image": "images/masaladosa.jpg",
+    "type":"veg",
+    "category":"main course",
+    "ingredients": [
+      "dosa batter",
+      "potatoes",
+      "mustard seeds",
+      "curry leaves"
+    ],
+    "steps": [
+      "Spread dosa batter on pan",
+      "Prepare potato masala",
+      "Place masala inside dosa",
+      "Fold and serve"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Pav Bhaji",
+    "image": "images/pavbhaji.jpg",
+    "category":"main course",
+    "type":"veg",
+    "ingredients": [
+      "potatoes", "tomatoes", "green peas", "cauliflower",  "capsicum", "onions", "garlic", "ginger", "a distinct pav bhaji masala spice"
+    ],
+    "steps": [
+      "Boil & Mash Veggies: Boil potatoes, cauliflower, peas, and carrots in a pressure cooker with 1 cup of water for 3-4 whistles until completely soft. Mash them thoroughly with a potato masher.",
+      "Make the Base (Masala): Heat butter and oil in a large pan (or tawa). Sauté chopped onions until golden. Add ginger-garlic paste and green chilies, then cook for 1 minute.",
+      "Add Tomatoes & Spices: Add chopped tomatoes and capsicum, cooking until they turn mushy. Add turmeric, red chili powder, and Pav Bhaji masala. Sauté until the oil separates.",
+      "Combine & Simmer: Add the mashed vegetables to the masala. Mix well and add water to adjust to a thick consistency. Mash everything again to combine flavors, then let it simmer for 5-10 minutes.",
+      "Finish Bhaji: Add a large knob of butter, lemon juice, and fresh coriander. Mix well.",
+      "Toast Pav: Slice pav in half, apply butter on a hot tawa, sprinkle a pinch of Pav Bhaji masala, and toast until golden and crispy.",
+      "Serve: Serve the hot bhaji with a dollop of butter, topped with coriander, along with chopped onions and lemon wedges on the side. "
+
+    ]
+  },
+   {
+    "id": 4,
+    "name": "Chole Bhature",
+    "image": "images/cholebhature.jpg",
+    "category":"main course",
+    "type":"veg",
+    "ingredients": [
+      "chickpeas"," onions"," tomatoes", "ginger-garlic paste",  "spices (cumin, coriander, chole masala, amchur)" , "refined flour (maida)", "yogurt", "semolina (sooji)","baking soda"
+    ],
+    "steps": [
+      "Soak: Soak 1 cup chickpeas (chana) in enough water for 8-10 hours or overnight.",
+"Pressure Cook: Drain the chana and add to a pressure cooker with 3 cups water, 1-2 tea bags (or dried amla), 1/4 tsp baking soda, and 1 tsp salt. Cook for 2-3 whistles until soft.",
+"Prepare Masala: Heat 1 tbsp oil in a pan. Add whole spices (1 tsp cumin seeds, 1 cinnamon stick, 2 cloves).",
+"Sauté Aromatics: Add finely chopped onions (1 large) and sauté until golden brown. Add ginger-garlic paste (1-2 tsp) and cook until the raw smell vanishes.",
+"Add Tomatoes & Spices: Add tomato puree (2-3 tomatoes) and cook until oil separates. Add 1 tsp turmeric, 1 tsp red chili powder, 1 tsp coriander powder, 1 tsp cumin powder, and 1 tbsp chole masala powder.",
+"Combine & Simmer: Add the cooked chickpeas and water. Add 1/2 tsp dry mango powder (amchur) or pomegranate powder (anardana) for tanginess. Simmer covered for 10-15 minutes on low heat to blend flavors. Garnish with cilantro and slit green chilies."
+    ]
+  },
+   {
+    "id": 5,
+    "name": "Chole Kulche",
+    "image": "images/cholekulche.jpg",
+     "category":"main course",
+    "type":"veg",
+    "ingredients": [
+      "soaked/boiled white peas", "onions", "tomatoes", "tamarind paste",  "spices (like chaat masala)", " refined flour", "yogurt", "butter "
+    ],
+    "steps": [
+      "Matar (Chole) Recipe:-Soak & Boil: Soak 1 cup white peas (matar) for 7-8 hours. Pressure cook with 2.5 cups water, a pinch of turmeric, and salt for 4-5 whistles until soft but not mashed.",
+"Prepare Mixture: In a large bowl, mix the boiled matar with 1 finely chopped onion, 2 tomatoes, 2 green chilies, and 1-inch ginger.",
+"Add Spices & Tang: Add 1 tsp red chili powder, 1 tsp roasted cumin powder, 1 tsp garam masala, 1 tbsp chaat masala, and 1.5 tbsp amchoor powder (dry mango powder).",
+"Tangy Finish: Add 2 tbsp tamarind chutney or lemon juice and 2 tbsp green chutney. Garnish with fresh coriander leaves. ",
+
+"Tawa Kulcha Recipe (No Yeast):-Dough: Mix 2 cups maida (refined flour), 1 tsp baking powder, 1/2 tsp baking soda, 1 tsp sugar, and salt. Add 4 tbsp curd and 2 tbsp oil/butter to make a soft dough using warm water.",
+"Rest: Cover the dough with a damp cloth and rest for 30–60 minutes.",
+"Cook: Roll out into oval or round shapes, sprinkle coriander leaves and kalonji (onion seeds) on top. Heat a tawa, apply water to one side of the kulcha, place it on the tawa, cover and cook for 2 minutes on medium heat.",
+"Roast: Flip and cook until golden brown spots appear. Apply butter before serving. "
+    ]
+  },
+   {
+    "id": 6,
+    "name": "Chowmein",
+    "image": "images/chowmein.jpg",
+     "category":"snacks",
+    "type":"veg",
+    "ingredients": [
+      "egg noodles", "soy sauce", "oyster sauce", "sesame oil", "ginger", "garlic", " green onion","red chilly","green chilly","spices","onion","capcicum","cabbage"
+    ],
+    "steps": [
+      "Boil the Noodles: Bring 4-5 cups of water to a rolling boil with 1 tsp salt and 1 tsp oil. Add noodles and cook according to package instructions until 90% cooked (slightly firm).",
+"Rinse and Cool: Drain the noodles immediately and rinse under cold water to stop cooking. Drizzle 1 tsp of oil and toss to prevent sticking, then set aside to cool completely.",
+"Prepare Aromatics & Veggies: Thinly slice all vegetables and chop garlic and ginger.",
+"Heat the Wok: Heat a large wok or kadhai on high heat until it starts to smoke.",
+"Stir-Fry: Add oil, then add chopped garlic, ginger, and green chilies. Stir-fry for 15 seconds. Add onions and sauté for 30 seconds, followed by carrots, cabbage, and capsicum. Stir-fry on high heat for 1–2 minutes; the vegetables should remain crunchy.",
+"Add Sauces & Noodles: Add soy sauce, red chili sauce, vinegar, black pepper, and salt. Mix well. Add the boiled noodles and toss on high heat using tongs or two spatulas for 2-3 minutes, ensuring the noodles are well-coated.",
+"Finish & Serve: Turn off the heat and garnish with chopped spring onion greens. Serve hot. "
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Maggie",
+    "image": "images/maggie.jpg",
+     "category":"snacks",
+    "type":"veg",
+    "ingredients": [
+      "onions", "tomatoes", "green chilies", "mixed veggies (peas, carrots, capsicum)","butter","Maggi tastemaker", "red chili powder", "turmeric",  "water"
+    ],
+    "steps": [
+      "Maggi: 2 packets (noodles + taste maker)",
+"Water: 2 cups (approx. 300-400 ml)",
+"Oil/Butter: 1-2 tbsp",
+"Vegetables: 1 small onion (chopped), 1 medium tomato (chopped), 1/4 cup peas, 1/4 cup capsicum",
+"Spices: 1-2 green chilies (chopped), 1/2 tsp red chili powder, 1/2 tsp turmeric powder (optional), 1/2 tsp Garam Masala (optional)",
+"Garnish: Coriander leaves"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Vada Pao",
+    "image": "images/vadapao.jpg",
+     "category":"snacks",
+    "type":"veg",
+    "ingredients": [
+      "boiled potatoes", "gram flour (besan)", "pav buns", "garlic", "green chilies", "curry leaves", "mustard seeds", "turmeric", "dried coconut"
+    ],
+    "steps": [
+      "Prepare the Filling (Batata Vada): Heat oil in a pan, add mustard seeds, curry leaves, chopped green chilies, ginger, and garlic. Add turmeric, hing, and boiled/mashed potatoes. Add salt and coriander leaves, mix well, and cool.",
+"Make Vada Balls: Shape the potato mixture into medium-sized, round balls.",
+"Prepare Batter & Fry: Mix besan, spices, salt, and water to create a thick, smooth batter. Dip the balls in the batter and deep-fry in hot oil over medium heat until they are golden and crispy.",
+"Assemble Vada Pav: Slit the pav (bread) without cutting it completely through. Apply green chutney on one side and dry garlic chutney on the other. Place the fried vada in the center and press gently.",
+"Serve: Serve immediately with fried green chilies and additional dry garlic chutney. "
+    ]
+  },
+  {
+    "id": 9,
+    "name": "White Sause Pasta",
+    "image": "images/whitesause.jpg",
+     "category":"snacks",
+    "type":"veg",
+    "ingredients": [
+      "butter",
+      "refined flour (maida)",
+      "milk",
+      "cheese",
+      "Seasonings",
+      "pasta",
+      "vegetable",
+      "garlic"
+    ],
+    "steps": [
+      "Boil the Pasta: Boil pasta in a large pot of salted water until al dente (tender but slightly firm). Drain and set aside, reserving cup of pasta water to adjust sauce consistency later.",
+"Sauté Vegetables: Heat 1 tsp butter/oil in a pan, add minced garlic and chopped veggies. Sauté on high heat for 2-3 minutes until slightly tender. Set aside.",
+"Make the Roux: In the same pan, melt 2 tbsp butter over medium-low heat. Add 1.5–2 tbsp all-purpose flour. Whisk constantly for 1 minute until the raw smell of flour is gone and it turns slightly toasted.",
+"Add Milk: Turn the heat to low. Slowly add milk while continuously whisking to prevent lumps.",
+"Thicken the Sauce: Cook on medium-low, stirring constantly, until the sauce thickens enough to coat the back of a spoon (about 3-4 minutes).",
+"Add Seasonings & Cheese: Add salt, black pepper, chili flakes, oregano, and grated cheese. Stir until the cheese melts and the sauce is smooth.",
+"Combine: Add the sautéed vegetables and cooked pasta to the white sauce. Mix well. If the sauce is too thick, add a few tablespoons of the reserved pasta water.",
+"Serve: Serve the white sauce pasta immediately, as it tends to thicken upon cooling."
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Red Sause Pasta",
+    "image": "images/redsausepasta.jpg",
+     "category":"snacks",
+    "type":"veg",
+    "ingredients": [
+      "pasta",
+      "water",
+      "salt",
+      "tamatoes",
+      "garlic","ketchup","onion","vegetables","cheese","Seasonings"
+    ],
+    "steps": [
+      "Prepare Pasta: Boil pasta in salted water until al dente (firm to the bite). Reserve some pasta water, then drain.",
+"Prepare Puree: Blanch tomatoes (optional) and blend them into a smooth puree.",
+"Sauté Aromatics: Heat oil/butter in a pan. Add chopped garlic and onions, sautéing until golden.",
+"Cook Sauce: Add tomato puree, salt, sugar, black pepper, chili flakes, and herbs. Cook until the raw smell leaves and the sauce reduces.",
+"Simmer: Stir in tomato ketchup for color and flavor. Add a few tablespoons of reserved pasta water to make the sauce creamy.",
+"Combine: Add boiled pasta to the sauce, tossing well until evenly coated.",
+"Serve: Garnish with cheese and basil/coriander leaves."
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Gol Gappe",
+    "image": "images/golgappe.jpg",
+     "category":"starter",
+    "type":"veg",
+    "ingredients": [
+      "semolina (suji)", "all-purpose flour (maida)", "whole wheat flour (atta)", "baking soda", "salt."
+    ],
+    "steps": [
+      "Spread dosa batter on pan",
+      "Prepare potato masala",
+      "Place masala inside dosa",
+      "Fold and serve"
+    ]
+  }
+
+]

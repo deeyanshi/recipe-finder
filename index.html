@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Wizard Recipe Finder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="loadingScreen">
+<h1>Welcome to Hogwarts Kitchen 🧙‍♂️</h1>
+</div>
+
+<header>
+<h1>🪄 Wizard Recipe Finder</h1>
+<div id="taskbar">
+
+<button onclick="sortAZ()">A → Z</button>
+
+<button onclick="sortZA()">Z → A</button>
+
+<button onclick="resetRecipes()">Reset</button>
+
+<button onclick="showFavorites()">Favorites</button>
+
+<button onclick="randomRecipe()">Random</button>
+<!-- <button onclick="showAll()">All</button> -->
+<button onclick="showVeg()">Veg</button>
+<button onclick="showNonVeg()">Non-Veg</button>
+<button onclick="toggleTheme()">🌙 Dark Mode</button>
+
+<select id="categorySelect">
+<option value="all">All</option>
+<option value="snacks">🍟 Snacks</option>
+<option value="starter">🥗 Starters</option>
+<option value="main course">🍛 Main Course</option>
+<option value="dessert">🍰 Dessert</option>
+<option value="drinks">🥤 Drinks</option>
+
+
+🥤 Drinks
+</select>
+
+</div>
+
+<input type="text" id="searchInput" placeholder="Ask the Sorting Hat for a recipe">
+<button id="searchBtn">Search</button>
+</header>
+
+<div id="recipes"></div>
+
+<h2>⭐ Favourite Recipes</h2>
+<div id="favList"></div>
+
+<div id="details"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

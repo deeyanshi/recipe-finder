@@ -1,0 +1,287 @@
+body{
+background:#0b0f2e;
+color:gold;
+font-family:Georgia;
+cursor:url("wand.png"),auto;
+}
+
+
+header{
+text-align:center;
+padding:20px;
+}
+
+#recipes{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+#searchInput{
+width:300px;        /* increase width so placeholder fits */
+padding:10px 15px;
+font-size:16px;
+border-radius:8px;
+border:2px solid gold;
+outline:none;
+}
+
+#searchInput::placeholder{
+color:#888;
+font-size:15px;
+}
+
+#searchBtn{
+padding:10px 15px;
+margin-left:8px;
+border:none;
+background:gold;
+border-radius:8px;
+font-size:15px;
+cursor:pointer;
+}
+
+.card{
+background:#1b1f3b;
+border:2px solid gold;
+margin:15px;
+padding:10px;
+width:200px;
+border-radius:10px;
+box-shadow:0 0 20px gold;
+transition:0.3s;
+}
+.card{
+width:230px;
+height:320px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+}
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+box-shadow:0 0 10px gold;
+}
+
+ .card img{
+width:100%;
+height:180px;       
+object-fit:cover;    
+border-radius:10px;
+}
+
+.card:hover{
+transform:scale(1.1);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+button{
+background:gold;
+border:none;
+padding:6px;
+cursor:pointer;
+}
+
+#loadingScreen{
+position:fixed;
+width:100%;
+height:100%;
+background:black;
+color:gold;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:40px;
+animation:fade 3s forwards;
+}
+
+@keyframes fade{
+0%{opacity:1}
+100%{opacity:0;visibility:hidden}
+}
+
+#favList div{
+background:#1b1f3b;
+border:1px solid gold;
+margin:5px;
+padding:8px;
+box-shadow:0 0 10px gold;
+}
+#favList{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+margin-top:20px;
+}
+h2{
+text-align:center;
+margin-top:30px;
+}
+#favList div{
+background:#1c1f4a;
+border:1px solid gold;
+padding:10px 20px;
+margin:8px;
+border-radius:8px;
+box-shadow:0 0 10px gold;
+width:250px;
+text-align:center;
+}
+
+
+#taskbar{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:15px;
+
+padding:12px;
+
+background:linear-gradient(90deg,#0b0f2e,#1c1f4a,#0b0f2e);
+
+border-bottom:2px solid gold;
+
+box-shadow:
+0 0 10px gold,
+0 0 20px rgba(255,215,0,0.6);
+
+font-family:'Cinzel', serif;
+}
+
+/* Taskbar Buttons */
+
+#taskbar button{
+
+background:#171a35;
+
+color:gold;
+
+border:1px solid gold;
+
+padding:7px 14px;
+
+border-radius:8px;
+
+cursor:pointer;
+
+font-size:14px;
+
+transition:all 0.3s ease;
+
+box-shadow:0 0 5px rgba(255,215,0,0.5);
+
+}
+
+/* Magical Hover Effect */
+
+#taskbar button:hover{
+
+background:gold;
+
+color:black;
+
+transform:scale(1.08);
+
+box-shadow:
+0 0 10px gold,
+0 0 20px gold,
+0 0 30px gold;
+
+}
+
+
+
+
+#topheading{
+text-align:center;
+color:gold;
+margin-top:20px;
+}
+
+
+/* dark mode-lightmode */
+/* Light mode */
+
+.light{
+background:white;
+color:black;
+}
+
+.light .card{
+background:#f5f5f5;
+color:black;
+border:1px solid #ccc;
+}
+
+.light button{
+background:#ddd;
+color:black;
+}
+
+.light #taskbar{
+background:#eee;
+border-bottom:1px solid #ccc;
+}
+
+
+
+
+/* dropdown */
+/* Category dropdown */
+
+#categorySelect{
+
+background:#171a35;
+
+color:gold;
+
+border:2px solid gold;
+
+padding:6px 12px;
+
+border-radius:8px;
+
+font-family:'Cinzel', serif;
+
+font-size:14px;
+
+cursor:pointer;
+
+box-shadow:
+0 0 5px gold,
+0 0 10px rgba(255,215,0,0.5);
+
+transition:0.3s;
+
+}
+
+/* Hover magical glow */
+
+#categorySelect:hover{
+
+box-shadow:
+0 0 10px gold,
+0 0 20px gold,
+0 0 30px gold;
+
+}
+
+/* Dropdown options */
+
+#categorySelect option{
+
+background:#1c1f4a;
+
+color:gold;
+
+}
+
+
